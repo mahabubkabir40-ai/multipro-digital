@@ -4232,6 +4232,716 @@ export const LOCATIONS: Record<string, LocationData> = {
       },
     ],
   },
+  'boston-epoxy-contractor-marketing': {
+    slug: 'boston-epoxy-contractor-marketing',
+    city: 'Boston',
+    state: 'MA',
+    stateFullName: 'Massachusetts',
+    region: 'Greater Boston & MetroWest',
+    metaTitle: 'Epoxy Contractor Marketing in Boston, MA | MultiPro Digital',
+    metaDescription: 'Exclusive 1-shop lockout for Boston epoxy contractors. Own Google Maps in Wellesley & Newton, stop shared inquiries, and book high-margin 3-car garages.',
+    headline: 'Lock Out Competing Epoxy Shops & Own Google Maps in Boston',
+    subheadline: 'Stop splitting $95 shared Angi inquiries with four other crews across MetroWest while your grinder sits in the trailer. We help strictly one Greater Boston concrete coating contractor own the Google 3-Pack and capture exclusive 3-car garages in Wellesley, Weston, and Lexington.',
+    territoryStatus: 'OPEN',
+    activePartner: null,
+    avgTicket: '$5,600 – $8,800',
+    garageType: 'MetroWest 3-car garages, carriage houses & salt-exposed basements',
+    sqftRate: '$6.00 – $8.50 / sq ft',
+    suburbs: ['Wellesley', 'Weston', 'Newton', 'Lexington', 'Concord', 'Sudbury', 'Hingham', 'Winchester', 'Needham', 'Andover'],
+    nearbyMarkets: [
+      { name: 'Hartford, CT', slug: 'hartford-epoxy-contractor-marketing' },
+      { name: 'Philadelphia, PA', slug: 'philadelphia-epoxy-contractor-marketing' },
+      { name: 'Buffalo, NY', slug: 'buffalo-epoxy-contractor-marketing' },
+    ],
+    climateAndSlabProfile: {
+      slabChallenge: 'Brutal New England freeze-thaw cycles, heavy sodium and magnesium chloride road brine tracked onto garage aprons, glacial till frost heaving, and spring snowmelt hydrostatic moisture vapor.',
+      prepRequirement: 'Heavy planetary diamond grinding to ICRI CSP 2–3 mechanical profile, deep polyurea crack mending along thermal-shock fractures, and ASTM F2170 slab relative humidity testing.',
+      coatingRecommendation: 'Deep-penetrating 100% solids epoxy moisture vapor barrier basecoat, 100% full broadcast vinyl flake across floors and stem walls, and brine-proof aliphatic polyaspartic topcoat.',
+      externalAuthorityName: 'AMPP Concrete Protection Standards',
+      externalAuthorityUrl: 'https://www.ampp.org',
+    },
+    marketPainPoints: [
+      'Shared inquiry brokers reselling Wellesley and Newton homeowners to five contractors simultaneously, triggering instant margin cuts.',
+      'Corrosive Massachusetts road salt brine and freeze-thaw spalling destroying un-sealed concrete aprons and peeling DIY paint kits.',
+      'Burning hours sitting on Route 128 or the Mass Pike only to quote homeowners expecting a $400 big-box roll-on kit.',
+      'Skilled local coating crews with industrial grinders outranked on Google Maps by national franchise aggregators.',
+    ],
+    growthPillars: [
+      {
+        title: 'MetroWest & Greater Boston 3-Pack Lockout',
+        description: 'Puts your shop into the top 3 spots on Google Maps across Wellesley, Weston, Lexington, and Hingham when affluent homeowners search for garage floor coatings.',
+      },
+      {
+        title: 'Instant 3-Car Garage Floor Estimator',
+        description: 'Pre-qualifies Middlesex and Norfolk County homeowners with real commercial square-foot pricing ($6.00–$8.50/sq ft) upfront before you drive out for moisture tests.',
+      },
+      {
+        title: 'Sub-1.5s High-Speed Mobile Showroom',
+        description: 'Loads salt-proof full broadcast flake, clean stem walls, and polyaspartic garage transformations instantaneously on any iPhone with zero lag.',
+      },
+    ],
+    faqs: [
+      {
+        question: "How does MultiPro help a Boston shop book $6,000–$8,800+ MetroWest garage floors?",
+        answer: "Greater Boston slabs suffer from brutal winter road brine, glacial frost heaving, and snowmelt vapor emissions. Our sub-1.5s showrooms highlight ICRI CSP 2–3 diamond grinding, polyurea crack mending, moisture vapor barriers, and aliphatic polyaspartic topcoats—commanding premium pricing in Wellesley, Weston, and Concord.",
+      },
+      {
+        question: "Are Greater Boston phone calls and quote requests 100% exclusive to my shop?",
+        answer: "Yes, strictly 100% exclusive. We never operate a shared inquiry pool like Angi or Thumbtack, and we lock out the entire Greater Boston and MetroWest territory for one concrete coating contractor.",
+      },
+      {
+        question: "How do you stop $400 tire-kickers from wasting my fuel sitting on I-95 or Route 9?",
+        answer: "Our built-in instant garage floor estimator shows realistic $6.00–$8.50/sq ft commercial pricing upfront before homeowners request an on-site moisture test, filtering out low-budget shoppers automatically.",
+      },
+      {
+        question: "How long does it take to rank in the Boston Google Maps 3-Pack?",
+        answer: "Your custom sub-1.5s showroom site and pricing calculator launch in 7 days. Strong Google Maps 3-Pack movement across Newton, Lexington, and Andover typically builds within 45 to 90 days.",
+      },
+      {
+        question: "Do I have to sign a long-term contract, and do I own my Google Business Profile?",
+        answer: "Never. We work strictly month-to-month, and you retain 100% ownership of your Google Business Profile, website domain, and brand assets at all times.",
+      },
+    ],
+  },
+  'washington-dc-epoxy-contractor-marketing': {
+    slug: 'washington-dc-epoxy-contractor-marketing',
+    city: 'Washington, D.C.',
+    state: 'DC',
+    stateFullName: 'District of Columbia',
+    region: 'DMV & Northern Virginia',
+    metaTitle: 'Epoxy Contractor Marketing in Washington, D.C. | MultiPro',
+    metaDescription: 'Exclusive 1-shop lockout for Washington, D.C. & NoVA epoxy contractors. Own Google Maps in McLean & Potomac, stop shared inquiries, and book 3-car garages.',
+    headline: 'Dominate Google Maps & Lock Out Competing Epoxy Shops in Washington, D.C.',
+    subheadline: 'Stop fighting four other crews over recycled Angi inquiries across Northern Virginia and Montgomery County while your grinder sits in the trailer. We partner with strictly one DMV concrete coating contractor to own the Google 3-Pack and capture exclusive 3-car garages in McLean, Great Falls, and Potomac.',
+    territoryStatus: 'OPEN',
+    activePartner: null,
+    avgTicket: '$5,600 – $8,900',
+    garageType: 'Executive 3-car & 4-car NoVA & Potomac garages, collector bays',
+    sqftRate: '$6.00 – $8.50 / sq ft',
+    suburbs: ['McLean', 'Great Falls', 'Potomac', 'Bethesda', 'Vienna', 'Reston', 'Ashburn', 'Leesburg', 'Chevy Chase', 'Oakton'],
+    nearbyMarkets: [
+      { name: 'Baltimore, MD', slug: 'baltimore-epoxy-contractor-marketing' },
+      { name: 'Richmond, VA', slug: 'richmond-epoxy-contractor-marketing' },
+      { name: 'Philadelphia, PA', slug: 'philadelphia-epoxy-contractor-marketing' },
+    ],
+    climateAndSlabProfile: {
+      slabChallenge: 'Piedmont expansive red clay and marine sediment subgrades drive differential settling cracks, while muggy Chesapeake summers push severe moisture vapor transmission (MVT) alongside winter salt-brine spalling.',
+      prepRequirement: 'Heavy mechanical diamond grinding to ICRI CSP 2–3 profile, structural polyurea crack mending, and ASTM F1869 calcium chloride or F2170 humidity testing prior to primer rollout.',
+      coatingRecommendation: 'Deep-penetrating 100% solids epoxy moisture vapor barrier basecoat, 100% full broadcast vinyl flake or luxury metallic finish, and hot-tire proof aliphatic polyaspartic topcoat.',
+      externalAuthorityName: 'ICRI Concrete Surface Profile Guidelines',
+      externalAuthorityUrl: 'https://www.icri.org',
+    },
+    marketPainPoints: [
+      'Shared inquiry brokers reselling McLean and Potomac homeowners to five crews, sparking immediate price undercutting.',
+      'Burning hours crawling on the Capital Beltway (I-495) or Dulles Toll Road to quote prospects expecting a $400 DIY paint job.',
+      'Expansive Northern Virginia clay cracking un-prepped slabs and humid summer vapor lifting cheap big-box coatings.',
+      'High-income executive homeowners in Great Falls and Bethesda bouncing off slow, outdated contractor websites on iPhones.',
+    ],
+    growthPillars: [
+      {
+        title: 'DMV & Northern Virginia 3-Pack Lockout',
+        description: 'Positions your shop in the top 3 spots on Google Maps across McLean, Potomac, Bethesda, and Ashburn when affluent homeowners search for garage floor coatings.',
+      },
+      {
+        title: 'Instant Executive Garage Price Estimator',
+        description: 'Pre-qualifies Fairfax, Loudoun, and Montgomery County homeowners with transparent commercial rates ($6.00–$8.50/sq ft) upfront before you schedule slab inspections.',
+      },
+      {
+        title: 'Sub-1.5s High-Speed Mobile Showroom',
+        description: 'Displays full broadcast flake, clean stem walls, and luxury metallic collector bays instantaneously on smartphones with zero lag.',
+      },
+    ],
+    faqs: [
+      {
+        question: "How does MultiPro help a DMV coating shop land $6,000–$8,900+ NoVA and Potomac garages?",
+        answer: "Homeowners in McLean, Great Falls, and Potomac expect commercial craftsmanship. Our sub-1.5s mobile showrooms showcase ICRI CSP 2–3 diamond grinding, polyurea crack mending, ASTM moisture testing, and aliphatic polyaspartic topcoats—filtering out cheap paint shoppers automatically.",
+      },
+      {
+        question: "Are Washington, D.C., Northern Virginia, and Montgomery County inquiries 100% exclusive?",
+        answer: "Yes, strictly 100% exclusive. We never operate a shared inquiry pool like Angi or HomeAdvisor, and we lock out the entire DMV metro territory for one concrete coating contractor.",
+      },
+      {
+        question: "How do you stop $400 price-shoppers from wasting my crew's time on the Beltway?",
+        answer: "Our instant online garage estimator calculates realistic $6.00–$8.50/sq ft commercial pricing upfront before a homeowner requests an on-site moisture test, eliminating low-ball inquiries before you burn fuel.",
+      },
+      {
+        question: "How long does it take to rank in the Google Maps 3-Pack across Northern Virginia and DC?",
+        answer: "Your custom sub-1.5s showroom site and pricing calculator launch within 7 days. Strong Google Maps 3-Pack rankings across McLean, Vienna, Bethesda, and Leesburg typically compound within 45 to 90 days.",
+      },
+      {
+        question: "Do I have to sign a long-term contract, and do I retain ownership of my Google Business Profile?",
+        answer: "Never. We work strictly month-to-month, and you retain 100% ownership of your Google Business Profile, domain, and brand assets at all times.",
+      },
+    ],
+  },
+  'san-francisco-epoxy-contractor-marketing': {
+    slug: 'san-francisco-epoxy-contractor-marketing',
+    city: 'San Francisco',
+    state: 'CA',
+    stateFullName: 'California',
+    region: 'San Francisco Bay, Marin & East Bay',
+    metaTitle: 'Epoxy Contractor Marketing in San Francisco, CA | MultiPro',
+    metaDescription: 'Exclusive 1-shop lockout for San Francisco & East Bay epoxy contractors. Own Google Maps in Danville & Marin, stop shared inquiries, and book luxury garages.',
+    headline: 'Lock Out Competing Epoxy Shops & Own Google Maps in San Francisco',
+    subheadline: 'Stop splitting $95 shared inquiries with four other crews across the Bay Area while your grinder sits in the trailer. We partner with strictly one San Francisco & East Bay concrete coating shop to dominate the Google 3-Pack and capture exclusive luxury garages in Danville, Walnut Creek, and Mill Valley.',
+    territoryStatus: 'OPEN',
+    activePartner: null,
+    avgTicket: '$6,200 – $9,800',
+    garageType: 'Luxury 3-car East Bay & Marin garages, wine-cellar & collector shops',
+    sqftRate: '$6.50 – $9.50 / sq ft',
+    suburbs: ['Danville', 'Alamo', 'Walnut Creek', 'Lafayette', 'Orinda', 'Pleasanton', 'Hillsborough', 'Burlingame', 'Mill Valley', 'Tiburon'],
+    nearbyMarkets: [
+      { name: 'San Jose, CA', slug: 'san-jose-epoxy-contractor-marketing' },
+      { name: 'Sacramento, CA', slug: 'sacramento-epoxy-contractor-marketing' },
+      { name: 'Reno, NV', slug: 'reno-epoxy-contractor-marketing' },
+    ],
+    climateAndSlabProfile: {
+      slabChallenge: 'San Francisco Bay marine fog saturation, expansive adobe bay-mud clays, and micro-seismic slab shifting drive high hydrostatic moisture vapor transmission (MVT) and hairline structural stress cracks.',
+      prepRequirement: 'Heavy planetary diamond grinding to ICRI CSP 2–3 profile, full flexible polyurea crack mending, and mandatory ASTM F2170 relative humidity testing prior to basecoat installation.',
+      coatingRecommendation: 'Zero-VOC 100% solids epoxy moisture vapor barrier basecoat, full broadcast vinyl flake or high-build quartz/metallic finish, and UV-stable aliphatic polyaspartic topcoat.',
+      externalAuthorityName: 'ASTM F2170 Concrete Moisture Standards',
+      externalAuthorityUrl: 'https://www.astm.org',
+    },
+    marketPainPoints: [
+      'Shared inquiry brokers reselling Danville, Alamo, and Burlingame homeowners to five shops simultaneously, crushing margins.',
+      'Bay Area coastal fog and bay-mud clay moisture blowing un-primed DIY paint kits right off concrete garage slabs.',
+      'Sitting in Bay Bridge or Highway 24 traffic only to quote prospects expecting a $500 big-box roll-on job.',
+      'Discerning East Bay and Marin homeowners bouncing off sluggish, dated contractor sites on iPhones.',
+    ],
+    growthPillars: [
+      {
+        title: 'San Francisco, Marin & East Bay 3-Pack Lockout',
+        description: 'Secures your shop in the top 3 spots on Google Maps across Danville, Walnut Creek, Hillsborough, and Mill Valley when homeowners search for garage floor coatings.',
+      },
+      {
+        title: 'Instant Luxury Garage Price Estimator',
+        description: 'Pre-qualifies Bay Area homeowners with transparent commercial square-foot pricing ($6.50–$9.50/sq ft) upfront before you roll a truck for moisture testing.',
+      },
+      {
+        title: 'Sub-1.5s High-Speed Mobile Showroom',
+        description: 'Displays zero-VOC full broadcast flake, stem walls, and metallic collector garages instantaneously on mobile devices with zero lag.',
+      },
+    ],
+    faqs: [
+      {
+        question: "How does MultiPro help a San Francisco & East Bay shop book $6,500–$9,800+ luxury garages?",
+        answer: "Bay Area slabs face expansive adobe clay, micro-seismic fissures, and marine-layer moisture vapor. Our sub-1.5s showrooms showcase ICRI CSP 2–3 diamond grinding, polyurea crack mending, ASTM F2170 testing, and zero-VOC aliphatic polyaspartic systems—commanding top-tier tickets in Danville, Alamo, and Marin.",
+      },
+      {
+        question: "Are East Bay, Peninsula, and Marin phone calls 100% exclusive to my shop?",
+        answer: "Yes, strictly 100% exclusive. We never operate a shared inquiry pool like Angi or Thumbtack, and we lock out the entire San Francisco–East Bay–Marin corridor for one coating contractor.",
+      },
+      {
+        question: "How do you keep $500 price-shoppers from wasting my crew's time in Bay Area traffic?",
+        answer: "Our instant garage pricing estimator presents realistic $6.50–$9.50/sq ft commercial pricing upfront before homeowners book an on-site moisture test, filtering out low-budget inquiries automatically.",
+      },
+      {
+        question: "How long does it take to rank in the Bay Area Google Maps 3-Pack?",
+        answer: "Your custom sub-1.5s showroom site and pricing calculator launch in 7 days. Strong Google Maps 3-Pack movement across Walnut Creek, Danville, Burlingame, and Mill Valley typically builds within 45 to 90 days.",
+      },
+      {
+        question: "Do I have to sign a long-term contract, and do I retain ownership of my Google Business Profile?",
+        answer: "Never. We work strictly month-to-month, and you retain 100% ownership of your Google Business Profile, website domain, and brand assets.",
+      },
+    ],
+  },
+  'west-palm-beach-epoxy-contractor-marketing': {
+    slug: 'west-palm-beach-epoxy-contractor-marketing',
+    city: 'West Palm Beach',
+    state: 'FL',
+    stateFullName: 'Florida',
+    region: 'Palm Beach & Treasure Coast',
+    metaTitle: 'Epoxy Contractor Marketing in West Palm Beach, FL | MultiPro',
+    metaDescription: 'Exclusive 1-shop lockout for Palm Beach County epoxy contractors. Own Google Maps in Jupiter & Boca Raton, stop shared inquiries, and book luxury garages.',
+    headline: 'Dominate Google Maps & Lock Out Competing Epoxy Shops in West Palm Beach',
+    subheadline: 'Stop fighting four other crews over recycled Angi inquiries across Palm Beach County while your grinder sits in the trailer. We partner with strictly one West Palm Beach concrete coating contractor to own the Google 3-Pack and capture exclusive 3-car garages and lanais in Jupiter, Boca Raton, and Wellington.',
+    territoryStatus: 'OPEN',
+    activePartner: null,
+    avgTicket: '$5,500 – $8,800',
+    garageType: 'Luxury 3-car & collector garages, Wellington tack rooms & coastal lanais',
+    sqftRate: '$5.75 – $8.25 / sq ft',
+    suburbs: ['Palm Beach Gardens', 'Jupiter', 'Boca Raton', 'Wellington', 'Delray Beach', 'Tequesta', 'Royal Palm Beach', 'Boynton Beach', 'North Palm Beach', 'Stuart'],
+    nearbyMarkets: [
+      { name: 'Miami, FL', slug: 'miami-epoxy-contractor-marketing' },
+      { name: 'Orlando, FL', slug: 'orlando-epoxy-contractor-marketing' },
+      { name: 'Naples, FL', slug: 'naples-epoxy-contractor-marketing' },
+    ],
+    climateAndSlabProfile: {
+      slabChallenge: 'Shallow coastal Atlantic water tables, porous oolitic coral limestone subsoils, and salt-laden ocean humidity drive severe hydrostatic moisture vapor transmission (MVT) and salt efflorescence through un-sealed slabs.',
+      prepRequirement: 'Heavy planetary diamond grinding to ICRI CSP 2–3 profile, salt efflorescence neutralization, and mandatory ASTM F1869 anhydrous calcium chloride moisture vapor testing.',
+      coatingRecommendation: 'Deep-penetrating moisture vapor barrier 100% solids epoxy basecoat rated to 15 lbs MVT, full broadcast vinyl flake or quartz across floors and stem walls, and UV-stable aliphatic polyaspartic topcoat.',
+      externalAuthorityName: 'ASTM F1869 Concrete Moisture Standards',
+      externalAuthorityUrl: 'https://www.astm.org',
+    },
+    marketPainPoints: [
+      'Shared inquiry brokers reselling Jupiter and Boca Raton homeowners to five shops simultaneously, eroding square-foot rates.',
+      'High coastal water tables and salt air blistering cheap 1-day roll-on kits within months of installation.',
+      'Driving up and down I-95 or Florida’s Turnpike only to quote prospects expecting a $400 big-box paint job.',
+      'Estate owners in Palm Beach Gardens and Wellington bouncing off slow, unprofessional websites on mobile.',
+    ],
+    growthPillars: [
+      {
+        title: 'Palm Beach County 3-Pack Lockout',
+        description: 'Puts your shop into the top 3 spots on Google Maps across Jupiter, Palm Beach Gardens, Wellington, and Boca Raton when homeowners search for garage floor coatings.',
+      },
+      {
+        title: 'Instant Garage & Lanai Price Estimator',
+        description: 'Pre-qualifies Palm Beach County homeowners with live commercial rates ($5.75–$8.25/sq ft) upfront before you roll out for moisture testing.',
+      },
+      {
+        title: 'Sub-1.5s High-Speed Mobile Showroom',
+        description: 'Loads UV-stable full broadcast flake, stem walls, and luxury collector bays instantaneously on any smartphone with zero lag.',
+      },
+    ],
+    faqs: [
+      {
+        question: "How does MultiPro help a West Palm Beach shop book $5,500–$8,800+ luxury garages and tack rooms?",
+        answer: "Palm Beach County slabs battle shallow water tables, coastal salt efflorescence, and blistering UV along open doors. Our sub-1.5s showrooms educate homeowners on ICRI CSP 2–3 diamond grinding, ASTM F1869 moisture testing, moisture vapor barriers, and UV-stable aliphatic polyaspartic topcoats.",
+      },
+      {
+        question: "Are Jupiter, Boca Raton, and Wellington phone calls 100% exclusive to my shop?",
+        answer: "Yes, strictly 100% exclusive. We never operate a shared inquiry pool like Angi or HomeAdvisor, and we lock out the entire West Palm Beach–Boca Raton–Jupiter corridor for one coating contractor.",
+      },
+      {
+        question: "How do you filter out $400 DIY shoppers along the I-95 corridor?",
+        answer: "Our instant garage and lanai pricing estimator displays realistic $5.75–$8.25/sq ft commercial pricing upfront before homeowners request an on-site moisture test, eliminating low-budget callers automatically.",
+      },
+      {
+        question: "How long does it take to rank in the Palm Beach County Google Maps 3-Pack?",
+        answer: "Your custom sub-1.5s showroom site and estimator launch within 7 days. Strong Google Maps 3-Pack visibility across Palm Beach Gardens, Boca Raton, Delray Beach, and Jupiter typically builds within 45 to 90 days.",
+      },
+      {
+        question: "Do I have to sign a long-term contract, and do I retain ownership of my Google Business Profile?",
+        answer: "Never. We work strictly month-to-month, and you retain 100% ownership of your Google Business Profile, website domain, and brand assets at all times.",
+      },
+    ],
+  },
+  'riverside-epoxy-contractor-marketing': {
+    slug: 'riverside-epoxy-contractor-marketing',
+    city: 'Riverside',
+    state: 'CA',
+    stateFullName: 'California',
+    region: 'Inland Empire',
+    metaTitle: 'Epoxy Contractor Marketing in Riverside, CA | MultiPro Digital',
+    metaDescription: 'Exclusive 1-shop lockout for Inland Empire epoxy contractors. Own Google Maps in Corona & Temecula, stop shared inquiries, and book 3-car & RV garages.',
+    headline: 'Lock Out Competing Epoxy Shops & Own Google Maps in Riverside',
+    subheadline: 'Stop sharing $95 Angi inquiries with four other crews across the Inland Empire while your grinder sits in the trailer. We help strictly one Riverside & Inland Empire concrete coating contractor own the Google 3-Pack and capture exclusive 3-car and RV-bay garages in Corona, Temecula, and Rancho Cucamonga.',
+    territoryStatus: 'OPEN',
+    activePartner: null,
+    avgTicket: '$5,400 – $8,600',
+    garageType: 'High-volume 3-car & 4-car garages, RV bays & desert-heat workshops',
+    sqftRate: '$5.75 – $8.25 / sq ft',
+    suburbs: ['Corona', 'Rancho Cucamonga', 'Temecula', 'Murrieta', 'Redlands', 'Eastvale', 'Chino Hills', 'Upland', 'Claremont', 'Yorba Linda'],
+    nearbyMarkets: [
+      { name: 'Los Angeles, CA', slug: 'los-angeles-epoxy-contractor-marketing' },
+      { name: 'San Diego, CA', slug: 'san-diego-epoxy-contractor-marketing' },
+      { name: 'Las Vegas, NV', slug: 'las-vegas-epoxy-contractor-marketing' },
+    ],
+    climateAndSlabProfile: {
+      slabChallenge: 'Scorching 108°F+ Inland Empire summer slab temperatures accelerate chemical flash-curing and hot-tire pickup, while expansive alluvial basin clays cause severe transverse slab cracking and chalky surface laitance.',
+      prepRequirement: 'Heavy planetary diamond grinding to ICRI CSP 2–3 profile, structural polyurea crack mending, and disciplined pot-life management calibrated for high ambient heat per AMPP standards.',
+      coatingRecommendation: 'High-build 100% solids epoxy moisture vapor barrier basecoat, 100% full broadcast vinyl flake across floors and stem walls, and UV-stable aliphatic polyaspartic topcoat engineered against hot-tire pickup.',
+      externalAuthorityName: 'AMPP Concrete Protection Standards',
+      externalAuthorityUrl: 'https://www.ampp.org',
+    },
+    marketPainPoints: [
+      'Shared inquiry brokers reselling Corona and Temecula homeowners to five crews simultaneously, forcing race-to-the-bottom pricing.',
+      '105°F+ summer garage heat causing cheap roll-on kits and poorly mixed epoxies to bubble, yellow, and lift under hot tires.',
+      'Burning diesel across the I-15 and 91 Freeway only to quote prospects expecting a $400 big-box paint job.',
+      'Established Inland Empire shops buried on page 2 of Google Maps beneath national coating franchises.',
+    ],
+    growthPillars: [
+      {
+        title: 'Inland Empire Google 3-Pack Lockout',
+        description: 'Puts your shop in the top 3 spots on Google Maps across Corona, Temecula, Rancho Cucamonga, and Redlands when homeowners search for garage floor coatings.',
+      },
+      {
+        title: 'Instant 3-Car & RV-Bay Estimator',
+        description: 'Pre-qualifies Riverside and San Bernardino County homeowners with commercial square-foot pricing ($5.75–$8.25/sq ft) upfront before you drive out for slab inspections.',
+      },
+      {
+        title: 'Sub-1.5s High-Speed Mobile Showroom',
+        description: 'Displays hot-tire proof full broadcast flake, clean stem walls, and RV-bay transformations instantaneously on any iPhone with zero lag.',
+      },
+    ],
+    faqs: [
+      {
+        question: "How does MultiPro help a Riverside & Inland Empire shop land $5,400–$8,600+ 3-car and RV garages?",
+        answer: "Inland Empire slabs endure 108°F+ summer heat, alluvial clay cracking, and intense hot-tire pickup. Our sub-1.5s showrooms highlight ICRI CSP 2–3 diamond grinding, polyurea crack mending, pot-life management, and UV-stable aliphatic polyaspartic topcoats—justifying commercial rates across Corona, Temecula, and Chino Hills.",
+      },
+      {
+        question: "Are Riverside, Corona, and Temecula phone calls 100% exclusive to my shop?",
+        answer: "Yes, strictly 100% exclusive. We never operate a shared inquiry pool like Angi or HomeAdvisor, and we lock out the entire Inland Empire territory for one concrete coating contractor.",
+      },
+      {
+        question: "How do you keep $400 price-shoppers from wasting my fuel along the I-15 and 91 corridors?",
+        answer: "Our built-in instant garage and RV-bay pricing estimator shows realistic $5.75–$8.25/sq ft rates upfront before homeowners request a visit, filtering out low-budget shoppers automatically.",
+      },
+      {
+        question: "How long does it take to rank in the Inland Empire Google Maps 3-Pack?",
+        answer: "Your custom sub-1.5s showroom site and pricing calculator launch in 7 days. Strong Google Maps 3-Pack visibility across Riverside, Corona, Rancho Cucamonga, and Temecula typically builds within 45 to 90 days.",
+      },
+      {
+        question: "Do I have to sign a long-term contract, and do I retain ownership of my Google Business Profile?",
+        answer: "Never. We work strictly month-to-month, and you retain 100% ownership of your Google Business Profile, domain, and brand assets at all times.",
+      },
+    ],
+  },
+  'new-orleans-epoxy-contractor-marketing': {
+    slug: 'new-orleans-epoxy-contractor-marketing',
+    city: 'New Orleans',
+    state: 'LA',
+    stateFullName: 'Louisiana',
+    region: 'Greater New Orleans & Northshore',
+    metaTitle: 'Epoxy Contractor Marketing in New Orleans, LA | MultiPro',
+    metaDescription: 'Exclusive 1-shop lockout for New Orleans & Northshore epoxy contractors. Own Google Maps in Mandeville & Metairie, stop shared inquiries, and book garages.',
+    headline: 'Dominate Google Maps & Lock Out Competing Epoxy Shops in New Orleans',
+    subheadline: 'Stop fighting four other crews over recycled Angi inquiries across Southshore and the Northshore while your grinder sits in the trailer. We partner with strictly one Greater New Orleans concrete coating shop to own the Google 3-Pack and capture exclusive 3-car garages in Mandeville, Covington, and Old Metairie.',
+    territoryStatus: 'OPEN',
+    activePartner: null,
+    avgTicket: '$5,100 – $7,900',
+    garageType: 'Northshore 3-car garages, raised-slab workshops & covered patios',
+    sqftRate: '$5.50 – $7.75 / sq ft',
+    suburbs: ['Mandeville', 'Covington', 'Madisonville', 'Old Metairie', 'Lakeview', 'Slidell', 'Kenner', 'Belle Chasse', 'Destrehan', 'River Ridge'],
+    nearbyMarkets: [
+      { name: 'Houston, TX', slug: 'houston-epoxy-contractor-marketing' },
+      { name: 'Birmingham, AL', slug: 'birmingham-epoxy-contractor-marketing' },
+      { name: 'Memphis, TN', slug: 'memphis-epoxy-contractor-marketing' },
+    ],
+    climateAndSlabProfile: {
+      slabChallenge: 'Below-sea-level Mississippi River delta alluvial clays, shallow water tables, and 90%+ Gulf Coast humidity generate extreme hydrostatic head pressure and moisture vapor transmission (MVT) that blister un-primed concrete coatings.',
+      prepRequirement: 'Aggressive mechanical diamond grinding to ICRI CSP 2–3 profile, mandatory ASTM F1869 calcium chloride or F2170 humidity testing, and structural polyurea crack mending across delta settlement fractures.',
+      coatingRecommendation: 'Heavy-duty moisture vapor barrier 100% solids epoxy primer rated up to 15+ lbs MVT, 100% full broadcast vinyl flake across floors and stem walls, and chemical-resistant aliphatic polyaspartic topcoat.',
+      externalAuthorityName: 'ASTM F1869 Moisture Test Standards',
+      externalAuthorityUrl: 'https://www.astm.org',
+    },
+    marketPainPoints: [
+      'Shared inquiry brokers reselling Mandeville and Metairie homeowners to five crews simultaneously, crushing margins.',
+      'Extreme delta hydrostatic moisture vapor blowing cheap big-box paint kits and low-solids coatings clean off garage slabs.',
+      'Driving across the Causeway or I-10 only to quote prospects expecting a $350 roll-on paint job.',
+      'Experienced South Louisiana coating crews buried below lead-aggregator directories on Google Maps.',
+    ],
+    growthPillars: [
+      {
+        title: 'New Orleans & Northshore 3-Pack Lockout',
+        description: 'Puts your shop in the top 3 spots on Google Maps across Mandeville, Covington, Old Metairie, and Lakeview when homeowners search for garage floor coatings.',
+      },
+      {
+        title: 'Moisture-Test & Garage Price Estimator',
+        description: 'Pre-qualifies St. Tammany and Jefferson Parish homeowners with commercial pricing ($5.50–$7.75/sq ft) upfront while positioning your ASTM moisture-barrier expertise.',
+      },
+      {
+        title: 'Sub-1.5s High-Speed Mobile Showroom',
+        description: 'Loads moisture-locked full broadcast flake floors, clean stem walls, and patio transformations instantaneously on any smartphone with zero lag.',
+      },
+    ],
+    faqs: [
+      {
+        question: "How does MultiPro help a New Orleans shop command $5,100–$7,900+ for moisture-barrier garages?",
+        answer: "Delta alluvial clay and near-surface water tables make un-mitigated coatings fail fast. Our sub-1.5s showrooms educate homeowners in Mandeville, Covington, and Metairie on ICRI CSP 2–3 diamond grinding, ASTM F1869 moisture vapor testing, polyurea crack mending, and true moisture-barrier epoxy basecoats.",
+      },
+      {
+        question: "Are Southshore and Northshore phone calls 100% exclusive to my shop?",
+        answer: "Yes, strictly 100% exclusive. We never operate a shared inquiry pool like Angi or Thumbtack, and we lock out the entire Greater New Orleans and Northshore market for one contractor.",
+      },
+      {
+        question: "How do you stop $400 price-shoppers from wasting my fuel crossing the Causeway?",
+        answer: "Our instant garage pricing estimator displays realistic $5.50–$7.75/sq ft commercial pricing upfront before homeowners book an on-site moisture test, filtering out low-budget callers automatically.",
+      },
+      {
+        question: "How long does it take to rank in the New Orleans Google Maps 3-Pack?",
+        answer: "Your custom sub-1.5s showroom site and pricing calculator launch within 7 days. Strong Google Maps 3-Pack rankings across Metairie, Mandeville, Covington, and Slidell typically build within 45 to 90 days.",
+      },
+      {
+        question: "Do I have to sign a long-term contract, and do I retain ownership of my Google Business Profile?",
+        answer: "Never. We work strictly month-to-month, and you retain 100% ownership of your Google Business Profile, website domain, and brand assets.",
+      },
+    ],
+  },
+  'fort-collins-epoxy-contractor-marketing': {
+    slug: 'fort-collins-epoxy-contractor-marketing',
+    city: 'Fort Collins',
+    state: 'CO',
+    stateFullName: 'Colorado',
+    region: 'Northern Colorado Front Range',
+    metaTitle: 'Epoxy Contractor Marketing in Fort Collins, CO | MultiPro',
+    metaDescription: 'Exclusive 1-shop lockout for Northern Colorado epoxy contractors. Own Google Maps in Windsor & Loveland, stop shared inquiries, and book 3-car & RV bays.',
+    headline: 'Lock Out Competing Epoxy Shops & Own Google Maps in Fort Collins',
+    subheadline: 'Stop sharing $95 Angi inquiries with four other crews across Larimer and Weld counties while your grinder sits in the trailer. We help strictly one Northern Colorado concrete coating contractor own the Google 3-Pack and capture exclusive 3-car and RV-bay garages in Fort Collins, Windsor, and Timnath.',
+    territoryStatus: 'OPEN',
+    activePartner: null,
+    avgTicket: '$5,400 – $8,600',
+    garageType: 'Front Range 3-car garages, oversized RV bays & heated outbuildings',
+    sqftRate: '$5.75 – $8.25 / sq ft',
+    suburbs: ['Windsor', 'Timnath', 'Loveland', 'Severance', 'Berthoud', 'Johnstown', 'Wellington', 'Greeley', 'Estes Park', 'Laporte'],
+    nearbyMarkets: [
+      { name: 'Denver, CO', slug: 'denver-epoxy-contractor-marketing' },
+      { name: 'Colorado Springs, CO', slug: 'colorado-springs-epoxy-contractor-marketing' },
+      { name: 'Salt Lake City, UT', slug: 'salt-lake-city-epoxy-contractor-marketing' },
+    ],
+    climateAndSlabProfile: {
+      slabChallenge: 'Northern Colorado expansive bentonite clay soils heave residential slabs, while 5,000+ ft UV exposure yellows cheap epoxies and winter Front Range magnesium chloride de-icing brine pits bare concrete aprons.',
+      prepRequirement: 'Heavy planetary diamond grinding to ICRI CSP 2–3 profile, structural polyurea crack mending across bentonite settling fractures, and ASTM F2170 moisture vapor testing.',
+      coatingRecommendation: 'Deep-penetrating 100% solids epoxy moisture vapor barrier basecoat, 100% full broadcast vinyl flake across slabs and stem walls, and UV-stable brine-proof aliphatic polyaspartic topcoat.',
+      externalAuthorityName: 'ICRI Concrete Surface Profile Guidelines',
+      externalAuthorityUrl: 'https://www.icri.org',
+    },
+    marketPainPoints: [
+      'Shared inquiry brokers reselling Windsor and Timnath homeowners to five crews simultaneously, crushing per-sq-ft margins.',
+      'Magnesium chloride snowmelt brine and high-altitude UV destroying un-sealed concrete aprons and yellowing cheap coatings.',
+      'Driving across Larimer and Weld counties only to quote prospects expecting a $350 DIY paint kit.',
+      'Skilled local coating shops outranked on Google Maps by Denver-based franchises.',
+    ],
+    growthPillars: [
+      {
+        title: 'Northern Colorado 3-Pack Lockout',
+        description: 'Secures your shop in the top 3 spots on Google Maps across Fort Collins, Windsor, Timnath, and Loveland when homeowners search for garage floor coatings.',
+      },
+      {
+        title: 'Instant 3-Car & RV-Bay Estimator',
+        description: 'Pre-qualifies Northern Colorado homeowners with live commercial rates ($5.75–$8.25/sq ft) upfront before you drive out for on-site slab inspections.',
+      },
+      {
+        title: 'Sub-1.5s High-Speed Mobile Showroom',
+        description: 'Loads salt-proof full broadcast flake floors, clean stem walls, and oversized RV bays instantaneously on any smartphone with zero lag.',
+      },
+    ],
+    faqs: [
+      {
+        question: "How does MultiPro help a Fort Collins shop capture $5,400–$8,600+ 3-car and RV garages?",
+        answer: "Front Range slabs endure expansive bentonite clay movement, high-altitude UV, and corrosive winter magnesium chloride brine. Our sub-1.5s showrooms highlight ICRI CSP 2–3 diamond grinding, polyurea crack mending, moisture vapor barriers, and UV-stable aliphatic polyaspartic topcoats.",
+      },
+      {
+        question: "Are Fort Collins, Windsor, and Loveland phone calls 100% exclusive to my shop?",
+        answer: "Yes, strictly 100% exclusive. We never operate a shared inquiry pool like Angi or HomeAdvisor, and we lock out the entire Northern Colorado Front Range for one contractor.",
+      },
+      {
+        question: "How do you keep $400 tire-kickers from wasting my fuel across Larimer and Weld counties?",
+        answer: "Our instant garage and RV-bay pricing estimator displays realistic $5.75–$8.25/sq ft rates upfront before homeowners request a slab check, filtering out low-budget shoppers automatically.",
+      },
+      {
+        question: "How long does it take to rank in the Fort Collins Google Maps 3-Pack?",
+        answer: "Your custom sub-1.5s showroom site and pricing calculator launch in 7 days. Strong Google Maps 3-Pack visibility across Fort Collins, Windsor, Timnath, and Loveland typically builds within 45 to 90 days.",
+      },
+      {
+        question: "Do I have to sign a long-term contract, and do I retain ownership of my Google Business Profile?",
+        answer: "Never. We work strictly month-to-month, and you retain 100% ownership of your Google Business Profile, domain, and brand assets.",
+      },
+    ],
+  },
+  'chattanooga-epoxy-contractor-marketing': {
+    slug: 'chattanooga-epoxy-contractor-marketing',
+    city: 'Chattanooga',
+    state: 'TN',
+    stateFullName: 'Tennessee',
+    region: 'Tennessee Valley & Scenic Corridor',
+    metaTitle: 'Epoxy Contractor Marketing in Chattanooga, TN | MultiPro',
+    metaDescription: 'Exclusive 1-shop lockout for Chattanooga epoxy contractors. Own Google Maps in Signal Mountain & Ooltewah, stop shared inquiries, and book 3-car garages.',
+    headline: 'Dominate Google Maps & Lock Out Competing Epoxy Shops in Chattanooga',
+    subheadline: 'Stop fighting four other crews over recycled Angi inquiries across Hamilton County while your grinder sits in the trailer. We partner with strictly one Chattanooga concrete coating contractor to own the Google 3-Pack and capture exclusive 3-car garages in Signal Mountain, Lookout Mountain, and Ooltewah.',
+    territoryStatus: 'OPEN',
+    activePartner: null,
+    avgTicket: '$5,000 – $7,600',
+    garageType: 'Mountain-ridge 3-car garages, basement garages & hobby workshops',
+    sqftRate: '$5.50 – $7.50 / sq ft',
+    suburbs: ['Signal Mountain', 'Lookout Mountain', 'Ooltewah', 'Collegedale', 'Hixson', 'Cleveland', 'Ringgold', 'Soddy-Daisy', 'Harrison', 'Apison'],
+    nearbyMarkets: [
+      { name: 'Nashville, TN', slug: 'nashville-epoxy-contractor-marketing' },
+      { name: 'Atlanta, GA', slug: 'atlanta-epoxy-contractor-marketing' },
+      { name: 'Knoxville, TN', slug: 'knoxville-epoxy-contractor-marketing' },
+    ],
+    climateAndSlabProfile: {
+      slabChallenge: 'Tennessee Valley karst limestone bedrock, hillside red clay runoff, and muggy summer river-valley humidity trigger hydrostatic moisture vapor transmission (MVT) and settling cracks across hillside and basement garage slabs.',
+      prepRequirement: 'Heavy planetary diamond grinding to ICRI CSP 2–3 profile, structural polyurea crack mending, and ASTM F1869 calcium chloride moisture testing prior to primer rollout.',
+      coatingRecommendation: 'Deep-penetrating moisture vapor barrier 100% solids epoxy basecoat, 100% full broadcast vinyl flake across slabs and stem walls, and hot-tire resistant aliphatic polyaspartic topcoat.',
+      externalAuthorityName: 'ICRI Concrete Surface Profile Guidelines',
+      externalAuthorityUrl: 'https://www.icri.org',
+    },
+    marketPainPoints: [
+      'Shared inquiry brokers reselling Signal Mountain and Ooltewah homeowners to five crews simultaneously, forcing price-slashing.',
+      'Hillside basement moisture vapor blistering cheap big-box paint kits and low-solids roll-on coatings.',
+      'Driving up and down I-75 or mountain ridges only to quote prospects expecting a $350 DIY kit.',
+      'Quality local coating crews buried on Google Maps below franchise chains.',
+    ],
+    growthPillars: [
+      {
+        title: 'Chattanooga & Valley 3-Pack Lockout',
+        description: 'Puts your shop in the top 3 spots on Google Maps across Signal Mountain, Lookout Mountain, Ooltewah, and Hixson when homeowners search for garage floor coatings.',
+      },
+      {
+        title: 'Instant 3-Car Garage Price Estimator',
+        description: 'Pre-qualifies Hamilton County and North Georgia homeowners with transparent commercial rates ($5.50–$7.50/sq ft) upfront before you drive out for moisture tests.',
+      },
+      {
+        title: 'Sub-1.5s High-Speed Mobile Showroom',
+        description: 'Loads moisture-locked full broadcast flake floors, clean stem walls, and metallic workshop transformations instantaneously on any smartphone with zero lag.',
+      },
+    ],
+    faqs: [
+      {
+        question: "How does MultiPro help a Chattanooga shop capture $5,000–$7,600+ mountain and valley garages?",
+        answer: "Chattanooga hillside and valley slabs contend with karst limestone settling, red clay runoff, and humid river-valley moisture vapor. Our sub-1.5s showrooms highlight ICRI CSP 2–3 diamond grinding, polyurea crack mending, ASTM F1869 moisture testing, and aliphatic polyaspartic topcoats.",
+      },
+      {
+        question: "Are Chattanooga, Signal Mountain, and Ooltewah phone calls 100% exclusive to my shop?",
+        answer: "Yes, strictly 100% exclusive. We never operate a shared inquiry pool like Angi or HomeAdvisor, and we lock out the entire Chattanooga–North Georgia corridor for one coating contractor.",
+      },
+      {
+        question: "How do you keep $400 tire-kickers from wasting my fuel climbing mountain ridges?",
+        answer: "Our instant garage pricing estimator displays realistic $5.50–$7.50/sq ft commercial pricing upfront before homeowners request an on-site moisture test, filtering out low-budget shoppers automatically.",
+      },
+      {
+        question: "How long does it take to rank in the Chattanooga Google Maps 3-Pack?",
+        answer: "Your custom sub-1.5s showroom site and pricing calculator launch in 7 days. Strong Google Maps 3-Pack visibility across Signal Mountain, Ooltewah, Hixson, and Cleveland typically builds within 45 to 90 days.",
+      },
+      {
+        question: "Do I have to sign a long-term contract, and do I retain ownership of my Google Business Profile?",
+        answer: "Never. We work strictly month-to-month, and you retain 100% ownership of your Google Business Profile, domain, and brand assets at all times.",
+      },
+    ],
+  },
+  'lexington-epoxy-contractor-marketing': {
+    slug: 'lexington-epoxy-contractor-marketing',
+    city: 'Lexington',
+    state: 'KY',
+    stateFullName: 'Kentucky',
+    region: 'Central Kentucky Bluegrass',
+    metaTitle: 'Epoxy Contractor Marketing in Lexington, KY | MultiPro Digital',
+    metaDescription: 'Exclusive 1-shop lockout for Lexington epoxy contractors. Own Google Maps in Beaumont & Nicholasville, stop shared inquiries, and book 3-car garages.',
+    headline: 'Lock Out Competing Epoxy Shops & Own Google Maps in Lexington',
+    subheadline: 'Stop sharing $95 Angi inquiries with four other crews across Fayette and Jessamine counties while your grinder sits in the trailer. We help strictly one Bluegrass concrete coating contractor own the Google 3-Pack and capture exclusive 3-car garages and estate barns in Beaumont, Andover, and Versailles.',
+    territoryStatus: 'OPEN',
+    activePartner: null,
+    avgTicket: '$5,100 – $7,800',
+    garageType: 'Bluegrass 3-car garages, estate workshops & equestrian tack bays',
+    sqftRate: '$5.50 – $7.75 / sq ft',
+    suburbs: ['Beaumont', 'Andover', 'Chevy Chase', 'Nicholasville', 'Georgetown', 'Versailles', 'Richmond', 'Winchester', 'Hamburg', 'Masterson Station'],
+    nearbyMarkets: [
+      { name: 'Louisville, KY', slug: 'louisville-epoxy-contractor-marketing' },
+      { name: 'Cincinnati, OH', slug: 'cincinnati-epoxy-contractor-marketing' },
+      { name: 'Nashville, TN', slug: 'nashville-epoxy-contractor-marketing' },
+    ],
+    climateAndSlabProfile: {
+      slabChallenge: 'Bluegrass karst limestone sinkhole topography and clay subgrades drive differential slab cracking and seasonal groundwater vapor transmission (MVT), paired with winter freeze-thaw road salt spalling on garage aprons.',
+      prepRequirement: 'Heavy planetary diamond grinding to ICRI CSP 2–3 profile, structural polyurea crack mending, and ASTM F2170 concrete relative humidity testing before basecoat application.',
+      coatingRecommendation: 'Deep-penetrating 100% solids epoxy moisture vapor barrier basecoat, 100% full broadcast vinyl flake across slabs and stem walls, and brine-proof aliphatic polyaspartic topcoat.',
+      externalAuthorityName: 'ICRI Concrete Surface Profile Guidelines',
+      externalAuthorityUrl: 'https://www.icri.org',
+    },
+    marketPainPoints: [
+      'Shared inquiry brokers reselling Beaumont, Andover, and Versailles homeowners to five shops, crushing square-foot margins.',
+      'Winter road salt brine and Bluegrass freeze-thaw cycles pitting bare concrete aprons and peeling cheap paint kits.',
+      'Driving across I-75 and Man o’ War Boulevard only to quote prospects expecting a $350 DIY paint job.',
+      'Skilled local coating contractors buried on Google Maps behind national lead-aggregator sites.',
+    ],
+    growthPillars: [
+      {
+        title: 'Lexington & Bluegrass 3-Pack Lockout',
+        description: 'Secures your shop in the top 3 spots on Google Maps across Beaumont, Andover, Nicholasville, and Georgetown when homeowners search for garage floor coatings.',
+      },
+      {
+        title: 'Instant 3-Car & Estate Bay Estimator',
+        description: 'Pre-qualifies Fayette, Jessamine, and Scott County homeowners with transparent commercial pricing ($5.50–$7.75/sq ft) upfront before you drive out for slab inspections.',
+      },
+      {
+        title: 'Sub-1.5s High-Speed Mobile Showroom',
+        description: 'Loads salt-proof full broadcast flake floors, clean stem walls, and estate shop transformations instantaneously on any smartphone with zero lag.',
+      },
+    ],
+    faqs: [
+      {
+        question: "How does MultiPro help a Lexington shop capture $5,100–$7,800+ Bluegrass garages and workshops?",
+        answer: "Central Kentucky slabs face karst limestone movement, summer vapor pressure, and winter road salt spalling. Our sub-1.5s showrooms showcase ICRI CSP 2–3 diamond grinding, polyurea crack mending, ASTM moisture testing, and aliphatic polyaspartic topcoats.",
+      },
+      {
+        question: "Are Lexington, Nicholasville, and Georgetown phone calls 100% exclusive to my shop?",
+        answer: "Yes, strictly 100% exclusive. We never operate a shared inquiry pool like Angi or Thumbtack, and we lock out the entire Lexington–Bluegrass market for one concrete coating contractor.",
+      },
+      {
+        question: "How do you stop $400 price-shoppers from wasting my fuel across Fayette County?",
+        answer: "Our instant garage pricing estimator displays realistic $5.50–$7.75/sq ft commercial pricing upfront before homeowners book an on-site moisture test, filtering out low-budget shoppers automatically.",
+      },
+      {
+        question: "How long does it take to rank in the Lexington Google Maps 3-Pack?",
+        answer: "Your custom sub-1.5s showroom site and pricing calculator launch within 7 days. Strong Google Maps 3-Pack visibility across Lexington, Beaumont, Nicholasville, and Versailles typically builds within 45 to 90 days.",
+      },
+      {
+        question: "Do I have to sign a long-term contract, and do I retain ownership of my Google Business Profile?",
+        answer: "Never. We work strictly month-to-month, and you retain 100% ownership of your Google Business Profile, domain, and brand assets.",
+      },
+    ],
+  },
+  'sioux-falls-epoxy-contractor-marketing': {
+    slug: 'sioux-falls-epoxy-contractor-marketing',
+    city: 'Sioux Falls',
+    state: 'SD',
+    stateFullName: 'South Dakota',
+    region: 'Southeastern South Dakota & I-29 Corridor',
+    metaTitle: 'Epoxy Contractor Marketing in Sioux Falls, SD | MultiPro Digital',
+    metaDescription: 'Exclusive 1-shop lockout for Sioux Falls epoxy contractors. Own Google Maps in Brandon & Harrisburg, stop shared inquiries, and book 3-car & heated shops.',
+    headline: 'Dominate Google Maps & Lock Out Competing Epoxy Shops in Sioux Falls',
+    subheadline: 'Stop fighting four other crews over recycled Angi inquiries across Minnehaha and Lincoln counties while your grinder sits in the trailer. We partner with strictly one Sioux Falls concrete coating contractor to own the Google 3-Pack and capture exclusive 3-car garages and heated toy shops in Brandon, Tea, and Harrisburg.',
+    territoryStatus: 'OPEN',
+    activePartner: null,
+    avgTicket: '$5,500 – $8,800',
+    garageType: 'Oversized 3-car & 4-car garages, heated shops & shouses',
+    sqftRate: '$5.75 – $8.25 / sq ft',
+    suburbs: ['Brandon', 'Harrisburg', 'Tea', 'Hartford', 'Renner', 'Dakota Dunes', 'Canton', 'Brookings', 'Yankton', 'Dell Rapids'],
+    nearbyMarkets: [
+      { name: 'Omaha, NE', slug: 'omaha-epoxy-contractor-marketing' },
+      { name: 'Minneapolis–St. Paul, MN', slug: 'minneapolis-epoxy-contractor-marketing' },
+      { name: 'Des Moines, IA', slug: 'des-moines-epoxy-contractor-marketing' },
+    ],
+    climateAndSlabProfile: {
+      slabChallenge: 'Extreme -20°F Plains winters, deep frost heaving across expansive glacial-till clay, and heavy sodium and magnesium chloride road brine tracked onto garage slabs drive severe freeze-thaw spalling and apron pitting.',
+      prepRequirement: 'Heavy planetary diamond grinding to ICRI CSP 2–3 profile, deep polyurea crack mending, and ASTM F2170 concrete humidity testing prior to primer rollout.',
+      coatingRecommendation: 'Deep-penetrating 100% solids epoxy moisture vapor barrier basecoat, 100% full broadcast vinyl flake across floors and stem walls, and cold-cure brine-proof aliphatic polyaspartic topcoat.',
+      externalAuthorityName: 'AMPP Concrete Protection Standards',
+      externalAuthorityUrl: 'https://www.ampp.org',
+    },
+    marketPainPoints: [
+      'Shared inquiry brokers reselling Brandon and Harrisburg homeowners to multiple crews simultaneously, driving down margins.',
+      'Sub-zero freeze-thaw cycles and corrosive winter road brine spalling bare garage aprons and destroying DIY paint kits.',
+      'Driving across the I-29 and I-90 corridors only to quote prospects expecting a $350 big-box roll-on job.',
+      'Established South Dakota coating crews outranked on Google Maps by franchise outfits.',
+    ],
+    growthPillars: [
+      {
+        title: 'Sioux Falls & I-29 Corridor 3-Pack Lockout',
+        description: 'Secures your shop in the top 3 spots on Google Maps across Sioux Falls, Brandon, Tea, and Harrisburg when homeowners search for garage floor coatings.',
+      },
+      {
+        title: 'Instant 3-Car & Heated Shop Estimator',
+        description: 'Pre-qualifies Minnehaha and Lincoln County homeowners with live commercial square-foot pricing ($5.75–$8.25/sq ft) upfront before you drive out for slab inspections.',
+      },
+      {
+        title: 'Sub-1.5s High-Speed Mobile Showroom',
+        description: 'Loads salt-proof full broadcast flake floors, clean stem walls, and oversized shop transformations instantaneously on any smartphone with zero lag.',
+      },
+    ],
+    faqs: [
+      {
+        question: "How does MultiPro help a Sioux Falls shop capture $5,500–$8,800+ 3-car garages and heated shops?",
+        answer: "South Dakota slabs endure -20°F winters, glacial-till frost heave, and brutal road salt brine. Our sub-1.5s showrooms highlight ICRI CSP 2–3 diamond grinding, polyurea crack mending, moisture vapor barriers, and cold-cure aliphatic polyaspartic topcoats built for harsh Plains winters.",
+      },
+      {
+        question: "Are Sioux Falls, Brandon, and Harrisburg phone calls 100% exclusive to my shop?",
+        answer: "Yes, strictly 100% exclusive. We never operate a shared inquiry pool like Angi or HomeAdvisor, and we lock out the entire Sioux Falls–I-29 metro territory for one concrete coating contractor.",
+      },
+      {
+        question: "How do you stop $400 tire-kickers from wasting my fuel across Minnehaha and Lincoln counties?",
+        answer: "Our instant garage and shop pricing estimator presents realistic $5.75–$8.25/sq ft commercial pricing upfront before homeowners request a slab check, filtering out low-budget shoppers automatically.",
+      },
+      {
+        question: "How long does it take to rank in the Sioux Falls Google Maps 3-Pack?",
+        answer: "Your custom sub-1.5s showroom site and pricing calculator launch in 7 days. Strong Google Maps 3-Pack visibility across Sioux Falls, Brandon, Tea, and Harrisburg typically builds within 45 to 90 days.",
+      },
+      {
+        question: "Do I have to sign a long-term contract, and do I retain ownership of my Google Business Profile?",
+        answer: "Never. We work strictly month-to-month, and you retain 100% ownership of your Google Business Profile, domain, and brand assets at all times.",
+      },
+    ],
+  },
 };
 
 export const ALL_LOCATION_SLUGS = Object.keys(LOCATIONS);
